@@ -1,4 +1,4 @@
-# Split expences for taxi or find travel fellow in telegram bot
+# Split taxi expences, find travel fellow in telegram bot
 ![Connect travelers with Share Ride Bot](https://static.ucraft.net/fs/ucraftsite/userFiles/shareride/images/0062634729-carpic2.png)
 ## @Share_ride_bot
 _Free ride-sharing platform for Telegram_
