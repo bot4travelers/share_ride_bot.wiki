@@ -1,0 +1,1 @@
+It is NOT commercial project, if you have any questions or propositions please send email to bot4travelers@gmail.com
